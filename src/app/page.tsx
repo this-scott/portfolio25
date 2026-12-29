@@ -15,16 +15,16 @@ export default async function Home() {
 const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCount")
 
   return (
-    <div className="snap-y snap-mandatory scroll-smooth overflow-y-scroll overflow-x-hidden scroll-py-8 h-screen font-sans flex-col justify-between items-center min-h-screen pt-8 px-4 sm:px-8 lg:px-12 pb-20 gap-16 lg:pt-20 ">
-      <main className="flex object-fill flex-col gap-10 lg:items-start xl:gap-30">
-        <div id="first sight" className="flex flex-col">
-          <div className="flex flex-row gap-3 justify-end pr-4 pb-4">
-            <a target="_blank" rel="noopener noreffer" href="https://scott-cv-presentation-slide-resources.s3.us-east-1.amazonaws.com/Scott_Styslinger_Resume.pdf"><h1 className="font-medium hover:underline">Resume</h1></a>
-            <a target="_blank" rel="noopener noreffer" href="https://github.com/this-scott"><h1 className="font-medium hover:underline">Github</h1></a>
-            <a target="_blank" rel="noopener noreffer" href="https://linkedin.com/in/this-scott"><h1 className="font-medium hover:underline">LinkedIn</h1></a>
+    <div className="font-sans min-h-screen pt-8 pb-20 lg:pt-20">
+      <main className="flex w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 object-fill flex-col gap-10 lg:items-start xl:gap-30">
+        <div id="top" className="flex flex-col w-full snap-start">
+          <div className="flex flex-row gap-3 justify-end pb-4">
+            <a target="_blank" rel="noopener noreffer" href="https://scott-cv-presentation-slide-resources.s3.us-east-1.amazonaws.com/Scott_Styslinger_Resume.pdf" className="font-medium hover:underline">Resume</a>
+            <a target="_blank" rel="noopener noreffer" href="https://github.com/this-scott" className="font-medium hover:underline">Github</a>
+            <a target="_blank" rel="noopener noreffer" href="https://linkedin.com/in/this-scott" className="font-medium hover:underline">LinkedIn</a>
           </div>
           <div className="flex flex-row flex-wrap justify-evenly h-full">
-            <div id="maintitle" className="pr-2 lg:pr-0 flex-1 flex flex-col items-center justify-center snap-center">
+            <div id="maintitle" className="pr-2 lg:pr-0 flex-1 flex flex-col items-start justify-center">
               <div id="not another div">
                 <h4 className="text-xl">{"Hi I'm"}</h4>
                 <h1 className="font-bold text-6xl sm:text-8xl">Scott Styslinger</h1>
@@ -38,14 +38,14 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
             </div>
           </div>
         </div>
-        <div id="about me section" className="flex flex-col flex-wrap w-full snap-start xl:px-10">
+        <div id="about" className="flex flex-col flex-wrap w-full snap-start">
           <h1 className="md:text-center font-bold text-6xl pb-4">About Me</h1>
-          <div className="flex flex-row flex-wrap justify-evenly h-full">
+          <div className="flex flex-row flex-wrap justify-evenly h-full gap-8">
             <div id="aboutmetext" className="flex-1 flex flex-col">
               <InfoCard
                 title={"Pitt Bachelor of Science"}
                 subtitle={'Information Science Major (Data Engineering Focus) \n Computer Science Minor, GPA: 3.2'}
-                text={["4 time hackathon competitor (1 award)", "VP of Public Relations for the Kappa Theta Pi Co-Ed Fraternity (2 years)", "VP of Philanthropy Chair for the Alpha Sigma Phi Fraternity (1 year)", "Undergraduate Researcher @ CMU Robotics Institute, Biorobotics Lab (2 years)"]}
+                text={["**Undergraduate Researcher** @ CMU Robotics Institute, Biorobotics Lab (2 years)", "**VP of Public Relations** for the Kappa Theta Pi Co-Ed Fraternity (2 years)", "**VP of Philanthropy** for the Alpha Sigma Phi Fraternity (1 year)", "4 time hackathon competitor (1 award)",]}
                 extra={[]}>
               </InfoCard>
               <h2 className="text-2xl pt-6">
@@ -70,8 +70,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
                   "Automated core workflows featuring a **Terraform-deployed web crawler** (Claude, Playwright, FastAPI) that cut event/job listing creation to a single link input, and API-integrated automations for metrics, polling aggregation, and Mailchimp, **eliminating 5 hrs/week of manual data entry**",
                   "**Vectorized 400 polls into a retrieval-augmented generation pipeline** using Amazon Bedrock for embeddings and OpenSearch for retrieval, replacing manual spreadsheet digging with natural-language queries for audience insights"
                 ]}
-                extra={[]}
-                className="snap-start">
+                extra={[]}>
               </InfoCard>
             </div>
             <div className="w-full md:w-1/4 rounded-lg p-2 bg-[#faf8f4] shadow-[0_8px_24px_rgba(110,51,32,0.15)] self-start">
@@ -79,7 +78,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
             </div>
           </div>
         </div>
-        <div id="previously section" className="flex flex-col w-full snap-start">
+        <div id="experience" className="flex flex-col w-full snap-start">
           <h1 className="text-center font-bold text-6xl pb-4">Previous Roles</h1>
           <div className="flex flex-row flex-wrap justify-evenly h-full gap-8">
             <div id="aboutmetext" className="flex-1 flex flex-col">
@@ -93,8 +92,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
                     "Much of my work revolved around sensors and data collection, I **evaluated three potential depth cameras with their software to see which best fit our use cases**. This involved intrinsic and hand-eye calibration",
                     "Created my own tool to tag rosbags for flat-level storage purposes and **created a script to automatically record and annotate suitcases** on conveyor belts into a coco dataset"
                   ]}
-                  extra={[]}
-                  className="snap-start">
+                  extra={[]}>
                 </InfoCard>
               </div>
               <div className="pt-4">
@@ -107,11 +105,10 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
                     "Developed software for a CNC Router, equipped with a camera and hole puncher, to **detect, approach, and remove harddrive screws using pneumatic force** with two other undergraduates. I focused on **screw detection, error handling, template comparisons with previously seen harddrives**",
                     "This project was later fitted to work with TVs where I **used object-character recognition tools to read small text TV labels**"
                   ]}
-                  extra={[]}
-                  className="snap-start">
+                  extra={[]}>
                 </InfoCard>
               </div>
-              <h2 className="font-bold text-3xl pt-4 snap-start">Other Jobs:</h2>
+              <h2 className="font-bold text-3xl pt-4">Other Jobs:</h2>
               <ul className="list-disc ml-6 text-lg">
                 <li>
                   <Markdown>**Front of House** @ Tatte (Fall 2025, Part time until June 2026)</Markdown>
@@ -135,7 +132,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
             </div>
           </div>
         </div>
-        <div id="gallery section" className="flex flex-col w-full gap-12 snap-start">
+        <div id="projects" className="flex flex-col w-full gap-12 snap-start">
           <div className="flex justify-center">
             <div className="flex flex-col">
               <h2 className="text-2xl pt-2">Here are some</h2>
@@ -159,7 +156,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
             text={[
               "Implemented YOLO detection and point-cloud template system",
               "Created an error correction system using homography between two cameras",
-              "Mapping and streamlining ros node traffic",
+              "Mapping and streamlining ROS node traffic",
               "Supported other undergraduate coworkers delegating tasks which fit their interests"
             ]}
             link={"https://drive.google.com/file/d/14ujnJgRBxbtB4BcVi4S2QRCynOP8oaFS/preview"}
@@ -191,7 +188,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
             link={"https://drive.google.com/file/d/1ELr0guDzNnKHQqBIyhHyNJyc21934TNr/preview"}
             extras={[]}
           />
-          <div id="steelhax2024_card" className="w-full h-auto flex flex-wrap flex-row snap-start">
+          <div id="steelhax2024_card" className="w-full h-auto flex flex-wrap flex-row">
             <div id="steelhax_media" className="flex flex-row w-full lg:w-3/5 object-contain h-auto">
               <div className="w-3/4 h-auto flex">
                 <Image className="w-full h-full object-fill" src={Steelhax_tensors} alt="Steelhax_tensors"></Image>
@@ -215,7 +212,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
                 ]}
               />
             </div>
-            <div id="More projects link" className="flex w-full justify-center snap-center pt-6">
+            <div id="More projects link" className="flex w-full justify-center pt-6">
               <div className="flex flex-col">
                   <h2 className="text-2xl pt-2">You can find</h2>
                   <Link target="_blank" rel="noopener noreffer" href={`https://github.com/this-scott`}><h1 className="font-bold text-3xl md:text-5xl underline">More Projects on Github</h1></Link>
@@ -223,7 +220,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
             </div>
           </div>
         </div>
-        <div id="wrapup" className="snap-start w-full pt-5 px-4 sm:px-8 lg:px-10">
+        <div id="contact" className="w-full pt-5 px-4 sm:px-8 lg:px-10 snap-start">
           <div className="flex flex-wrap justify-center">
             <div className="flex flex-col text-xl justify-center">
               <h1 className="font-bold text-5xl md:text-6xl text-center">Contact Me</h1>
