@@ -1,5 +1,3 @@
-import type { InferGetStaticPropsType, GetStaticProps } from 'next'
-
 export async function fetchLeetcodeValue(username:string, qtarget:string) {
     let query = ''
     if (qtarget=="submissionCount") {

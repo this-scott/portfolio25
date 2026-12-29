@@ -2,7 +2,7 @@ import { InfoCard } from "./infoCard"
 
 export function GalleryCard({title, subtitle, text, link, extras} : {title:string, subtitle:string, text:string[], link:string, extras:React.ReactNode[]}) {
     return(
-        <div className="flex flex-wrap flex-row w-full h-auto snap-start">
+        <div className="flex flex-wrap flex-row w-full h-auto">
             <div className="w-full lg:w-3/5">
               <iframe className="w-full aspect-video" src={link} title="Embedded Post" allowFullScreen={true}></iframe>
             </div>

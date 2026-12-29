@@ -23,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="overflow-x-hidden">
+    <html lang="en" className="snap-y snap-proximity overflow-x-hidden">
       <body
         className={`${notoSans.variable} ${geistMono.variable} antialiased overflow-x-hidden`}
       >
