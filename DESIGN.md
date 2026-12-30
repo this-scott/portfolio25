@@ -50,13 +50,17 @@ Loaded via `next/font/google` in `src/app/layout.tsx` and mapped in `src/app/glo
   - Props: `text: string`, `src: string`
   - External link opening in a new tab with `underline text-yellow-600 font-bold`.
 - **`GalleryCard`** (`src/components/galleryCard.tsx`)
-  - Props: `title`, `subtitle`, `text`, `link`, `extras`
-  - Combines an `aspect-video` `<iframe>` embed (`lg:w-3/5`) with an `InfoCard` (`lg:w-2/5`).
+  - Props: `title`, `subtitle`, `text: string[]`, `media: GalleryMedia` (`iframe` | matted `images` | matted `placeholder`), `links?: GalleryLink[]` (`{ text, src, prefix? }[]`)
+  - Renders a 60/40 media/details split (`lg:w-3/5` / `lg:w-2/5`) using serializable props so categories pass cleanly from Server to Client Components.
+- **`ProjectGallery`** (`src/components/projectGallery.tsx`, `'use client'`)
+  - Props: `categories: ProjectCategory[]` (each holding `id`, `label`, and `projects: GalleryCardProps[]`)
+  - Renders an accessible editorial underline tab bar (`role="tablist"`/`tab`/`tabpanel`) with local state showing the active category's `GalleryCard` list.
 - **`ConstructionCard`** (`src/components/constructionCard.tsx`)
   - Minimal status/placeholder banner with home navigation link.
 
 ## 5. Data & Conventions
 
+- **Modular category data** (`src/data/projects.ts`): Exports typed `ProjectCategory[]` arrays of plain serializable `GalleryCardProps` objects so new categories or cards can be added without editing JSX.
 - **Server-side fetching** (`src/lib/lcqueries.tsx`): Uses Next.js `fetch` with ISR caching (`next: { revalidate: 86400 }`) for external GraphQL stats.
 - **Conventions / cleanup notes**:
   - Prefer a single `<h1>` per page with semantic heading levels (`h2`, `h3`) and `<a>` for nav links.
