@@ -72,27 +72,22 @@ export const projectCategories: ProjectCategory[] = [
     ],
   },
   {
-    id: "full-stack",
-    label: "Full Stack",
+    id: "ml-vision",
+    label: "ML & Computer Vision",
     projects: [
       {
-        title: "Full Stack Project Placeholder",
-        subtitle: "Coming Soon",
+        title: "Polling RAG Pipeline",
+        subtitle: "Capitol CNCT",
         text: [
-          "Placeholder card for previewing layout and spacing in this category.",
+          "Built a RAG pipeline over 400 polls using **Amazon Bedrock** and **OpenSearch**",
+          "Cut weekly audience-research time from **5 hours to 3 hours**",
         ],
         media: {
           type: "placeholder",
-          label: "Preview media coming soon",
+          label: "Architecture diagram coming soon",
         },
         links: [],
       },
-    ],
-  },
-  {
-    id: "hackathons",
-    label: "Hackathons",
-    projects: [
       {
         title: "Visiboard",
         subtitle: "Tartanhacks 2025",
@@ -152,23 +147,172 @@ export const projectCategories: ProjectCategory[] = [
           },
         ],
       },
+      {
+        title: "Whiteboard Scanner",
+        subtitle: "Personal Project",
+        text: [
+          "Python implementation of Zhang & He's *Whiteboard Scanning and Image Enhancement* paper",
+          "Uses traditional contour detection and image enhancement to rectify whiteboard captures",
+          "Iteratively tuned through automated detection logging and visual evaluation",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Preview media coming soon",
+        },
+        links: [
+          {
+            text: "Github",
+            src: "https://github.com/this-scott/Whiteboard-Scanner",
+          },
+        ],
+      },
+      {
+        title: "3D MMA Attack Visualizer",
+        subtitle: "Data Visualization Project",
+        text: [
+          "Explored **YOLO keypoint tracking** to analyze fighter poses and attacks",
+          "Rendered popular MMA attacks in **3D using Blender and Python**",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Preview media coming soon",
+        },
+        links: [
+          {
+            text: "Github",
+            src: "https://github.com/this-scott/MMARenders",
+          },
+        ],
+      },
     ],
   },
   {
-    id: "other",
-    label: "Other",
+    id: "cloud-systems",
+    label: "Cloud & Systems",
     projects: [
       {
-        title: "Other Project Placeholder",
-        subtitle: "Coming Soon",
+        title: "AI Form-Automation Microservice",
+        subtitle: "Capitol CNCT",
         text: [
-          "Placeholder card for previewing layout and spacing in this category.",
+          "Deployed with **Terraform**, **FastAPI**, **Playwright**, and the **Claude API**",
+          "Automated two 15-item forms into a single shareable link",
+          "Handles **114 weekly runs**, saving **5 hours/week**",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Architecture diagram coming soon",
+        },
+        links: [],
+      },
+      {
+        title: "Security & Infrastructure Hardening",
+        subtitle: "Capitol CNCT",
+        text: [
+          "Led security audits and remediated vulnerabilities across the platform",
+          "Implemented **least-privilege tiered credentials**, **2FA**, and token expiration",
+          "Restricted **VPC access** to load balancers and **Tailscale VPN**",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Architecture diagram coming soon",
+        },
+        links: [],
+      },
+      {
+        title: "OAK-D Daily Driver",
+        subtitle: "Personal Project",
+        text: [
+          "C++ Linux driver bridging Luxonis **OAK-D stereo cameras** to **V4L2** as a standard webcam",
+          "Uses **udev** rules and event listeners to start and stop streams on demand",
+          "Outputs 1080p 30fps video compatible with browsers and Zoom, packaged for Debian",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Preview media coming soon",
+        },
+        links: [
+          {
+            text: "Github",
+            src: "https://github.com/this-scott/OAK-D-Daily-Driver",
+          },
+        ],
+      },
+      {
+        title: "Discord Speaker",
+        subtitle: "Personal Project",
+        text: [
+          "**Rust** audio speaker service that streams Spotify into Discord voice channels",
+          "Built with **Librespot** and **Serenity** and packaged as a **Docker** image",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Preview media coming soon",
+        },
+        links: [
+          {
+            text: "Github",
+            src: "https://github.com/this-scott/Discord_Speaker",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "full-stack",
+    label: "Full Stack",
+    projects: [
+      {
+        title: "Capitol CNCT Platform",
+        subtitle: "Capitol CNCT",
+        text: [
+          "Developed and maintained a **Next.js**, **.NET C#**, and **SQL** platform serving **1,500 MAUs**",
+          "Shipped product features driving **31% user growth** in 8 months",
         ],
         media: {
           type: "placeholder",
           label: "Preview media coming soon",
         },
         links: [],
+      },
+      {
+        title: "Chipotle Price Index",
+        subtitle: "Personal Project",
+        text: [
+          "Multithreaded **Java + Selenium** scraper collecting Chipotle menus and prices via a pub/sub queue",
+          "**Go** backend and **React** interactive map for comparing locations and regional pricing",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Preview media coming soon",
+        },
+        links: [
+          {
+            text: "Scraper Github",
+            src: "https://github.com/this-scott/Chipotle-Scraper",
+          },
+          {
+            text: "Website Github",
+            src: "https://github.com/this-scott/Chipotle-Scraper-Website",
+          },
+        ],
+      },
+      {
+        title: "Portfolio Website",
+        subtitle: "Personal Project",
+        text: [
+          "Built with **Next.js** and TypeScript in a warm, minimal editorial layout",
+          "Dockerized and deployed via **Amazon ECR**, **AWS ECS (EC2)**, load balancer, and ACM HTTPS",
+        ],
+        media: {
+          type: "placeholder",
+          label: "Preview media coming soon",
+        },
+        links: [
+          {
+            text: "Github",
+            src: "https://github.com/this-scott/portfolio25",
+          },
+        ],
       },
     ],
   },
