@@ -14,17 +14,17 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
     <div className="font-sans min-h-screen pt-8 pb-20 lg:pt-20">
       <main className="flex w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 object-fill flex-col gap-10 lg:items-start xl:gap-30">
         <div id="top" className="flex flex-col w-full snap-start">
-          <div className="flex flex-row gap-3 justify-end pb-4">
-            <a target="_blank" rel="noopener noreffer" href="https://scott-cv-presentation-slide-resources.s3.us-east-1.amazonaws.com/Scott_Styslinger_Resume.pdf" className="font-medium hover:underline">Resume</a>
-            <a target="_blank" rel="noopener noreffer" href="https://github.com/this-scott" className="font-medium hover:underline">Github</a>
-            <a target="_blank" rel="noopener noreffer" href="https://linkedin.com/in/this-scott" className="font-medium hover:underline">LinkedIn</a>
+          <div className="flex flex-row gap-5 justify-end pb-4">
+            <a target="_blank" rel="noopener noreffer" href="https://scott-cv-presentation-slide-resources.s3.us-east-1.amazonaws.com/Scott_Styslinger_Resume.pdf" className="font-bold hover:underline">Resume</a>
+            <a target="_blank" rel="noopener noreffer" href="https://github.com/this-scott" className="font-bold hover:underline">Github</a>
+            <a target="_blank" rel="noopener noreffer" href="https://linkedin.com/in/this-scott" className="font-bold hover:underline">LinkedIn</a>
           </div>
           <div className="flex flex-row flex-wrap justify-evenly h-full">
             <div id="maintitle" className="pr-2 lg:pr-0 flex-1 flex flex-col items-start justify-center">
               <div id="not another div">
                 <h4 className="text-xl">{"Hi I'm"}</h4>
                 <h1 className="font-bold text-6xl sm:text-8xl">Scott Styslinger</h1>
-                <h4 className="pt-4 text-xl">MS Applied Machine Learning, SWE with Robotics and Full Stack Experience</h4>
+                <h4 className="pt-4 text-xl">M.S. Applied Machine Learning, SWE with Robotics and Full Stack Experience</h4>
               </div>
             </div>
             <div className="w-full md:w-1/2">
@@ -44,7 +44,7 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
                   <div>
                     <h3 className="font-bold text-2xl">M.S. Applied Machine Learning</h3>
                     <h4 className="font-bold text-xl">University of Maryland</h4>
-                    <p className="text-lg">In Progress · Expecting May 2027</p>
+                    <p className="text-lg">In Progress · Expecting May 2028</p>
                   </div>
                   <div>
                     <h3 className="font-bold text-2xl">B.S. Information Science</h3>
@@ -65,17 +65,17 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
                   <div>
                     <h3 className="text-2xl font-bold">Software Engineer @ Capitol CNCT</h3>
                     <p className="text-lg">September 2025–December 2026</p>
-                    <p className="text-lg pt-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <p className="text-lg pt-1">Maintained a Next.js, .NET C#, and SQL platform for 1,500 MAUs while shipping AI automation, a RAG pipeline, and security hardening.</p>
                   </div>
                   <div>
                     <h3 className="text-2xl font-bold">Software Systems Intern @ Journey Robotics</h3>
-                    <p className="text-lg">April 2025–August 2025</p>
-                    <p className="text-lg pt-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <p className="text-lg">April 2025–September 2025</p>
+                    <p className="text-lg pt-1">Helped develop the sensor and ROS software for a six-axis robotic arm unloading airport baggage from trolleys onto conveyors.</p>
                   </div>
                   <div>
                     <h3 className="text-2xl font-bold">Undergraduate Researcher @ CMU Biorobotics Lab</h3>
                     <p className="text-lg">September 2023–April 2025</p>
-                    <p className="text-lg pt-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <p className="text-lg pt-1">Built ROS, computer vision, point-cloud alignment, synthetic data generation, and OCR pipelines for automated e-waste recycling.</p>
                   </div>
                 </div>
               </div>
@@ -107,11 +107,11 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
                   <div>
                     <h3 className="font-bold text-2xl">Non-Technical Jobs</h3>
                     <ul className="list-disc ml-6 text-lg">
-                      <li className="pt-1"><strong>Front of House</strong> @ Tatte (Fall 2025–June 2026)</li>
+                      <li className="pt-1"><strong>Front of House</strong> @ Tatte Bakery and Cafe (Fall 2025–June 2026)</li>
                       <li className="pt-1"><strong>DC Tour Guide</strong> @ US Ghost Adventures (Summer 2023)</li>
-                      <li className="pt-1"><strong>Busboy</strong> @ Local Country Club (Summer 2023)</li>
-                      <li className="pt-1"><strong>Summer Camp Counselor</strong> @ Lavner Edu (End Summer 2022)</li>
-                      <li className="pt-1"><strong>Delivery Driver</strong> @ Domino{"'"}s (Spring+Summer 2021)</li>
+                      <li className="pt-1"><strong>Busboy</strong> @ Columbia Country Club (Summer 2023)</li>
+                      <li className="pt-1"><strong>Summer Camp Counselor</strong> @ Lavner Education (End Summer 2022)</li>
+                      <li className="pt-1"><strong>Delivery Driver</strong> @ Domino{"'"}s (Spring 2021-Summer 2021)</li>
                     </ul>
                   </div>
                 </div>
@@ -125,28 +125,26 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
         <div id="projects" className="flex flex-col w-full gap-12 snap-start">
           <div className="flex justify-center">
             <div className="flex flex-col">
-              <h2 className="text-2xl pt-2">Here are some</h2>
-              <h1 className="font-bold text-5xl">{"Projects I've worked on"}</h1>
-              <h3 className="pt-2">(The Gallery Section)</h3>
+              <h1 className="font-bold text-6xl">{"My Projects"}</h1>
             </div>
           </div>
           <ProjectGallery categories={projectCategories} />
-          
-          <div id="More projects link" className="flex w-full justify-center pt-6">
-            <div className="flex flex-col">
-              <h2 className="text-2xl pt-2">You can find</h2>
-              <Link target="_blank" rel="noopener noreffer" href={`https://github.com/this-scott`}><h1 className="font-bold text-4xl underline">More Projects on Github</h1></Link>
-            </div>
+        </div>
+
+        <div id="More projects link" className="flex w-full justify-center">
+          <div className="flex flex-col">
+            <h2 className="text-2xl">You can find</h2>
+            <Link target="_blank" rel="noopener noreffer" href={`https://github.com/this-scott`}><h1 className="font-bold text-4xl underline">More Projects on Github</h1></Link>
           </div>
         </div>
         
         {/* Contact me might go. Could also trade for a simpler best ways to reach me */}
-        <div id="contact" className="w-full pt-5 px-4 sm:px-8 lg:px-10 snap-start">
+        <div id="contact" className="w-full px-4 sm:px-8 lg:px-10 snap-start">
           <div className="flex flex-wrap justify-center">
             <div className="flex flex-col text-xl justify-center">
               <h1 className="font-bold text-4xl md:text-4xl text-center">Contact Me</h1>
               <div className="flex flex-col">
-              <h3>I put together and self hosted this website in less than two weeks. Since then it{"'"}s only been occasional maintenance. If you feel I{"'"}d be a good fit for your project or company I{"'"}d love to get in touch: </h3>
+              <h3>I put together and hosted this website in less than two weeks in 2025. If you feel I{"'"}d be a good fit for your project or company I{"'"}d love to get in touch. </h3>
               <h3></h3>
               </div>
               <div className="flex flex-row font-medium px-4 sm:px-8 lg:px-12 justify-evenly p-3">

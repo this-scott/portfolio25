@@ -1,6 +1,7 @@
 import type { GalleryCardProps } from "@/components/galleryCard";
 import Steelhax_tensors from "@/assets/Tensors.png";
 import Lit from "@/assets/SteelhacksXI.jpeg";
+import CnctScreenshot from "@/assets/CnctScreenshot.png";
 
 export type ProjectCategory = {
   id: string;
@@ -17,8 +18,9 @@ export const projectCategories: ProjectCategory[] = [
         title: "Baggage Handling Robot",
         subtitle: "Journey Robotics",
         text: [
-          "Still the coolest thing I've worked on",
-          "The majority of my work is listed above",
+          "Built **C++/Python ROS nodes** and adapted **Karel** scripts to coordinate dual Ethernet cameras over **TCP sockets** for baggage detection and alignment",
+          "Evaluated **Enenso**, **Lucid**, and **Luxonis** Ethernet/IP depth cameras for ROS compatibility, vision performance, and reliability requirements",
+          "Adapted existing modules for **luggage image collection** tools to generate additional training data",
         ],
         media: {
           type: "iframe",
@@ -36,10 +38,9 @@ export const projectCategories: ProjectCategory[] = [
         title: "Harddrive Screw Remover",
         subtitle: "CMU Biorobotics Lab",
         text: [
-          "Implemented YOLO detection and point-cloud template system",
-          "Created an error correction system using homography between two cameras",
-          "Mapping and streamlining ROS node traffic",
-          "Supported other undergraduate coworkers delegating tasks which fit their interests",
+          "Implemented **YOLOv11** detection and an **ICP point-cloud template** system to detect previously seen hard-drives",
+          "Created an error correction system using **homography** between two cameras",
+          "Mapped and streamlined **ROS** node traffic to optimize processing speeds",
         ],
         media: {
           type: "iframe",
@@ -58,9 +59,9 @@ export const projectCategories: ProjectCategory[] = [
         title: "Data Generation Tool",
         subtitle: "CMU Biorobotics Lab",
         text: [
-          "Completed gui tool for ease of use",
-          "Tool supports data generation for area based classification and YOLACT Object Detection Model",
-          "Implemented existing model versions for one click crop",
+          "Completed a **GUI tool** to streamline dataset labeling",
+          "Supported data generation for area-based classification and **YOLACT** object detection",
+          "Integrated existing model versions for **one-click cropping**",
         ],
         media: {
           type: "iframe",
@@ -82,20 +83,16 @@ export const projectCategories: ProjectCategory[] = [
           "Built a RAG pipeline over 400 polls using **Amazon Bedrock** and **OpenSearch**",
           "Cut weekly audience-research time from **5 hours to 3 hours**",
         ],
-        media: {
-          type: "placeholder",
-          label: "Architecture diagram coming soon",
-        },
         links: [],
       },
       {
         title: "Visiboard",
         subtitle: "Tartanhacks 2025",
         text: [
-          "Visiboard makes people translucent against whiteboards",
-          "Allows students to read writing on board without obstruction",
-          "Uses color threshold to segment foreground against whiteboard",
-          "Writes background to a buffer which replaces foreground",
+          "Video recording platform built with **OpenCV** and **PyQt5** that makes people translucent against whiteboards",
+          "Allows students to read writing on the board without obstruction",
+          "Uses **color thresholding** to segment foreground objects against the whiteboard",
+          "Writes the background to a **buffer** that replaces the foreground in real time",
         ],
         media: {
           type: "iframe",
@@ -117,9 +114,9 @@ export const projectCategories: ProjectCategory[] = [
         title: "Rewilding Project",
         subtitle: "Steelhacks XI",
         text: [
-          "Runner Up: Best Sustainability with AI",
-          "Visual planner which used area maps(rasters) to determine if tree removal would make a more biodiverse environment",
-          "Scored biodiversity according to ratio between open space, water, and shaded space for habitats",
+          "**Runner Up:** Best Sustainability with AI",
+          "Visual planner (**Svelte** and **Flask**) using raster area maps to evaluate whether tree removal improves biodiversity",
+          "Processed raster maps with **PyTorch** tensors on **AWS EC2** to score biodiversity across the **open space, water, and shaded habitat** ratio",
         ],
         media: {
           type: "images",
@@ -148,35 +145,12 @@ export const projectCategories: ProjectCategory[] = [
         ],
       },
       {
-        title: "Whiteboard Scanner",
-        subtitle: "Personal Project",
-        text: [
-          "Python implementation of Zhang & He's *Whiteboard Scanning and Image Enhancement* paper",
-          "Uses traditional contour detection and image enhancement to rectify whiteboard captures",
-          "Iteratively tuned through automated detection logging and visual evaluation",
-        ],
-        media: {
-          type: "placeholder",
-          label: "Preview media coming soon",
-        },
-        links: [
-          {
-            text: "Github",
-            src: "https://github.com/this-scott/Whiteboard-Scanner",
-          },
-        ],
-      },
-      {
         title: "3D MMA Attack Visualizer",
         subtitle: "Data Visualization Project",
         text: [
-          "Explored **YOLO keypoint tracking** to analyze fighter poses and attacks",
           "Rendered popular MMA attacks in **3D using Blender and Python**",
+          "Explored **YOLO keypoint tracking** to analyze fighter poses and attacks (tested, needed to implement SORT)",
         ],
-        media: {
-          type: "placeholder",
-          label: "Preview media coming soon",
-        },
         links: [
           {
             text: "Github",
@@ -191,17 +165,13 @@ export const projectCategories: ProjectCategory[] = [
     label: "Cloud & Systems",
     projects: [
       {
-        title: "AI Form-Automation Microservice",
+        title: "Form-entry Automation Microservice",
         subtitle: "Capitol CNCT",
         text: [
           "Deployed with **Terraform**, **FastAPI**, **Playwright**, and the **Claude API**",
           "Automated two 15-item forms into a single shareable link",
           "Handles **114 weekly runs**, saving **5 hours/week**",
         ],
-        media: {
-          type: "placeholder",
-          label: "Architecture diagram coming soon",
-        },
         links: [],
       },
       {
@@ -212,10 +182,6 @@ export const projectCategories: ProjectCategory[] = [
           "Implemented **least-privilege tiered credentials**, **2FA**, and token expiration",
           "Restricted **VPC access** to load balancers and **Tailscale VPN**",
         ],
-        media: {
-          type: "placeholder",
-          label: "Architecture diagram coming soon",
-        },
         links: [],
       },
       {
@@ -226,10 +192,6 @@ export const projectCategories: ProjectCategory[] = [
           "Uses **udev** rules and event listeners to start and stop streams on demand",
           "Outputs 1080p 30fps video compatible with browsers and Zoom, packaged for Debian",
         ],
-        media: {
-          type: "placeholder",
-          label: "Preview media coming soon",
-        },
         links: [
           {
             text: "Github",
@@ -241,13 +203,9 @@ export const projectCategories: ProjectCategory[] = [
         title: "Discord Speaker",
         subtitle: "Personal Project",
         text: [
-          "**Rust** audio speaker service that streams Spotify into Discord voice channels",
+          "**Rust** audio speaker service that streams Spotify audio into Discord voice channels",
           "Built with **Librespot** and **Serenity** and packaged as a **Docker** image",
         ],
-        media: {
-          type: "placeholder",
-          label: "Preview media coming soon",
-        },
         links: [
           {
             text: "Github",
@@ -267,12 +225,23 @@ export const projectCategories: ProjectCategory[] = [
         text: [
           "Developed and maintained a **Next.js**, **.NET C#**, and **SQL** platform serving **1,500 MAUs**",
           "Shipped product features driving **31% user growth** in 8 months",
+          "Rebuilt static **iOS app** as a web port using **Capacitor** to reduce development scope"
         ],
         media: {
-          type: "placeholder",
-          label: "Preview media coming soon",
+          type: "images",
+          images: [
+            {
+              src: CnctScreenshot,
+              alt: "Capitol CNCT platform polls page screenshot",
+            },
+          ],
         },
-        links: [],
+        links: [
+          {
+            text: "Live Site",
+            src: "https://connect.capitolcnct.com/",
+          },
+        ],
       },
       {
         title: "Chipotle Price Index",
@@ -281,18 +250,10 @@ export const projectCategories: ProjectCategory[] = [
           "Multithreaded **Java + Selenium** scraper collecting Chipotle menus and prices via a pub/sub queue",
           "**Go** backend and **React** interactive map for comparing locations and regional pricing",
         ],
-        media: {
-          type: "placeholder",
-          label: "Preview media coming soon",
-        },
         links: [
           {
-            text: "Scraper Github",
-            src: "https://github.com/this-scott/Chipotle-Scraper",
-          },
-          {
-            text: "Website Github",
-            src: "https://github.com/this-scott/Chipotle-Scraper-Website",
+            text: "Github",
+            src: "https://github.com/this-scott/Chipotle-Price-Index",
           },
         ],
       },
@@ -302,11 +263,8 @@ export const projectCategories: ProjectCategory[] = [
         text: [
           "Built with **Next.js** and TypeScript in a warm, minimal editorial layout",
           "Dockerized and deployed via **Amazon ECR**, **AWS ECS (EC2)**, load balancer, and ACM HTTPS",
+          "Returned to Vercel for cost reasons"
         ],
-        media: {
-          type: "placeholder",
-          label: "Preview media coming soon",
-        },
         links: [
           {
             text: "Github",
