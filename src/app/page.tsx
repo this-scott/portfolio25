@@ -14,10 +14,10 @@ const problemsCompleted = await fetchLeetcodeValue("this-scott", "submissionCoun
     <div className="font-sans min-h-screen pt-8 pb-20 lg:pt-20">
       <main className="flex w-full max-w-[1920px] mx-auto px-4 sm:px-8 lg:px-12 object-fill flex-col gap-10 lg:items-start xl:gap-30">
         <div id="top" className="flex flex-col w-full snap-start">
-          <div className="flex flex-row gap-5 justify-end pb-4">
-            <a target="_blank" rel="noopener noreffer" href="https://scott-cv-presentation-slide-resources.s3.us-east-1.amazonaws.com/Scott_Styslinger_Resume.pdf" className="font-bold hover:underline">Resume</a>
-            <a target="_blank" rel="noopener noreffer" href="https://github.com/this-scott" className="font-bold hover:underline">Github</a>
-            <a target="_blank" rel="noopener noreffer" href="https://linkedin.com/in/this-scott" className="font-bold hover:underline">LinkedIn</a>
+          <div className="flex flex-row gap-5 justify-end pb-4 text-lg">
+            <a target="_blank" rel="noopener noreffer" href="https://scott-cv-presentation-slide-resources.s3.us-east-1.amazonaws.com/Scott_Styslinger_Resume.pdf" className="font-medium hover:underline">Resume</a>
+            <a target="_blank" rel="noopener noreffer" href="https://github.com/this-scott" className="font-medium hover:underline">Github</a>
+            <a target="_blank" rel="noopener noreffer" href="https://linkedin.com/in/this-scott" className="font-medium hover:underline">LinkedIn</a>
           </div>
           <div className="flex flex-row flex-wrap justify-evenly h-full">
             <div id="maintitle" className="pr-2 lg:pr-0 flex-1 flex flex-col items-start justify-center">
